@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true,
+    "ignoreDeprecations": "6.0",
+    "baseUrl": ".",
+    "paths": {
+      "@nexapanel": ["../library/src/index.ts"],
+      "@nexapanel/*": ["../library/src/*"],
+      "react": ["node_modules/react"],
+      "react/*": ["node_modules/react/*"],
+      "react-dom": ["node_modules/react-dom"],
+      "react-dom/*": ["node_modules/react-dom/*"],
+      "@mui/material": ["node_modules/@mui/material"],
+      "@mui/material/*": ["node_modules/@mui/material/*"],
+      "@mui/icons-material": ["node_modules/@mui/icons-material"],
+      "@mui/icons-material/*": ["node_modules/@mui/icons-material/*"],
+      "@emotion/react": ["node_modules/@emotion/react"],
+      "@emotion/react/*": ["node_modules/@emotion/react/*"],
+      "@emotion/styled": ["node_modules/@emotion/styled"],
+      "@emotion/styled/*": ["node_modules/@emotion/styled/*"]
+    }
+  },
+  "include": ["src", "../library/src"]
+}
